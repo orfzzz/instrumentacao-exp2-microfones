@@ -1,0 +1,2 @@
+Copie aqui as pastas "Free field 4189 DATA" e "Diffuse 4942 DATA" do CD Microphone Viewer da B&K.
+Esses arquivos são do fabricante e não vão para o repositório (ver o README).

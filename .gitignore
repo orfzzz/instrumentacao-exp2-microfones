@@ -1,0 +1,6 @@
+# arquivos do CD da B&K: não publicar (ver README)
+dados/microphone_viewer/*
+!dados/microphone_viewer/LEIA.txt
+
+# figuras geradas pelo script
+figs/
