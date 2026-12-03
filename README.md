@@ -1,4 +1,4 @@
-# Experimento 2: microfones de medição em câmara reverberante
+# Experimento: microfones de medição em câmara reverberante
 
 Código e dados do Experimento 2 da disciplina Instrumentação em Acústica e Vibrações (Engenharia Acústica, UFSM), 2026.
 
